@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080d0b">
+<meta name="description" content="تحميل Mos Client Utility لماينكرافت Fabric مع أدوات HUD وتخصيص الواجهة.">
+<title>Mos Client — تحميل المود</title>
+<style>
+:root{color-scheme:dark;--bg:#080d0b;--panel:#111a15;--line:#26382d;--green:#78f0a1;--muted:#a0afa5;--text:#f2f7f3}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 85% 0%,#163722 0,transparent 38%),var(--bg);color:var(--text);font-family:Arial,"Segoe UI",sans-serif;line-height:1.7}a{color:inherit;text-decoration:none}a:focus-visible{outline:2px solid var(--green);outline-offset:4px}.wrap{width:min(1100px,92%);margin:auto}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:20px;direction:ltr}.cube{width:38px;height:38px;display:grid;place-items:center;background:linear-gradient(145deg,#a1ffb8,#24944d);border-radius:11px;color:#07140c;box-shadow:0 0 25px #39cf7040;font-size:22px}.navlinks{display:flex;gap:18px;color:var(--muted);font-size:14px}.hero{padding:65px 0 38px;display:grid;grid-template-columns:1.3fr .7fr;align-items:center;gap:42px}.tag,.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid #78f0a133;border-radius:99px;padding:5px 12px;color:var(--green);font-size:13px;background:#78f0a10c}.dot{width:8px;height:8px;border-radius:50%;background:var(--green)}h1{font-size:clamp(38px,6vw,66px);line-height:1.2;margin:18px 0;letter-spacing:-1px}h1 span,.accent{color:var(--green)}.lead,.sub{color:var(--muted)}.lead{font-size:18px;max-width:600px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 19px;border-radius:11px;font-weight:700}.primary{background:var(--green);color:#07110a}.secondary{border:1px solid var(--line)}.stats,.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.stats{margin:10px 0 20px}.card,.stat,.preview{background:linear-gradient(145deg,#152019,#0d1410);border:1px solid var(--line);border-radius:17px;padding:20px}.stat strong{display:block;font-size:clamp(22px,4vw,34px);color:var(--green);line-height:1.35}.stat span,.note,.card p{color:var(--muted);font-size:14px}.preview{padding:18px;box-shadow:0 20px 60px #0005;direction:ltr}.bar,.row{display:flex;justify-content:space-between;align-items:center;gap:10px}.bar{border-bottom:1px solid var(--line);padding:6px 0 12px;font-size:13px}.row{background:#ffffff06;border:1px solid #ffffff0b;border-radius:9px;padding:9px 11px;margin-top:8px;font-size:14px}.state{color:var(--green);font-size:11px;background:#78f0a117;padding:2px 8px;border-radius:99px}.section{padding:32px 0;scroll-margin-top:15px}h2{font-size:27px;margin:0 0 4px}h3{font-size:18px;margin:4px 0}.sub{margin:0 0 20px}.card p{margin:4px 0}.version{font-size:24px;font-weight:800;color:var(--green);direction:ltr;text-align:right}.release{display:inline-block;color:var(--muted);font-size:12px}.count{font-size:13px;color:var(--muted);margin-top:12px}.card .btn{width:100%}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.footer{border-top:1px solid var(--line);padding:20px 0;color:var(--muted);font-size:13px}.note{font-size:12px}.install{padding-right:22px;color:var(--muted)}bdi{unicode-bidi:isolate}
+@media(max-width:760px){.hero{grid-template-columns:1fr;gap:20px;padding:38px 0 20px}.grid,.features{grid-template-columns:repeat(2,minmax(0,1fr))}.stats{gap:8px}.stat{padding:12px}.navlinks{gap:9px}}@media(max-width:480px){.grid,.features{grid-template-columns:1fr}.stats{grid-template-columns:1fr}.navlinks a:last-child{display:none}}
+</style>
+</head>
+<body>
+<header class="wrap nav"><div class="brand"><span class="cube">◆</span> MOS CLIENT</div><nav class="navlinks"><a href="#downloads">التحميل</a><a href="#features">المميزات</a><a href="#install">التثبيت</a></nav></header>
+<main class="wrap">
+<section class="hero">
+<div><div class="tag"><i class="dot"></i> Minecraft Java · Fabric</div><h1>العب براحتك.<br><span>وخلي الواجهة على ذوقك.</span></h1><p class="lead">Mos Client Utility لأدوات الراحة وتخصيص الـHUD. اختار إصدار لعبتك ونزّل الملف المناسب.</p><div class="actions"><a class="btn primary" href="#downloads">اختار إصدارك ↓</a><a class="btn secondary" href="#install">طريقة التثبيت</a></div></div>
+<aside class="preview" aria-label="معاينة توضيحية للواجهة"><div class="bar"><b>MOS CLIENT</b><span class="accent">Right Shift</span></div><div class="row">Keystrokes HUD <span class="state">Enable</span></div><div class="row">Armor HUD <span class="state">Enable</span></div><div class="row">Totem Counter <span class="state">Enable</span></div><div class="row">Waypoints <span class="state">Enable</span></div><div class="row">Full Brightness <span class="release">Disabled</span></div></aside>
+</section>
+<section aria-label="إحصائيات التحميل"><div class="stats"><div class="stat"><strong id="users">—</strong><span>متصفحات حمّلت المود تقريبًا</span></div><div class="stat"><strong id="total">—</strong><span>إجمالي طلبات التحميل</span></div><div class="stat"><strong id="popular">—</strong><span>أكثر إصدار تحميلًا</span></div></div><p class="note" id="status" role="status">جاري قراءة الإحصائيات…</p></section>
+<section class="section" id="downloads"><h2>تحميل المود</h2><p class="sub">كل ملف مخصص لإصدار Minecraft المكتوب عليه. نزّل نسخة واحدة فقط.</p><div class="grid" id="catalog"></div><noscript>فعّل JavaScript لعرض ملفات التحميل.</noscript></section>
+<section class="section" id="features"><h2>المميزات</h2><p class="sub">المميزات المتاحة ممكن تختلف حسب الإصدار.</p><div class="features"><article class="card"><h3>HUD قابل للتحريك</h3><p>خصص أماكن عناصر الواجهة بشكل مستقل حسب النسخة.</p></article><article class="card"><h3>تخصيص الواجهة</h3><p>افتح القائمة باستخدام Right Shift واضبط خيارات العرض.</p></article><article class="card"><h3>معلومات اللعب</h3><p>خيارات لعرض FPS وPing وKeystrokes والدروع وعدّاد التوتم في النسخ الأحدث.</p></article></div></section>
+<section class="section" id="install"><h2>طريقة التثبيت</h2><ol class="install"><li>ثبّت Fabric Loader وFabric API المطابقين لإصدار Minecraft.</li><li>استخدم Java 21 لنسخة 1.21.11 أو Java 25 لنسخ 26.x.</li><li>احذف ملفات Mos Client القديمة من مجلد <b>mods</b> وحط الملف الجديد.</li><li>شغّل Fabric واضغط Right Shift لفتح القائمة.</li></ol></section>
+</main><footer class="wrap footer">© Mos Client Utility · واجهة عربية</footer>
+<script>
+const releases = [{"file":"mos-client-utility-26.3-0.8.2.jar","mod":"0.8.2","java":25,"game":"26.3"},{"file":"mos-client-utility-26.2-0.8.1.jar","mod":"0.8.1","java":25,"game":"26.2"},{"file":"mos-client-utility-26.1.2-0.8.2.jar","mod":"0.8.2","java":25,"game":"26.1.2"},{"file":"mos-client-utility-26.1.1-0.8.2.jar","mod":"0.8.2","java":25,"game":"26.1.1"},{"file":"mos-client-utility-26.1-0.8.2.jar","mod":"0.8.2","java":25,"game":"26.1"},{"file":"mos-client-utility-1.21.11-0.8.1.jar","mod":"0.8.1","java":21,"game":"1.21.11"}];
+const local = location.protocol === 'file:';
+const fmt = n => new Intl.NumberFormat('ar-EG').format(n);
+const catalog = document.getElementById('catalog');
+for (const release of releases) {
+  const card = document.createElement('article'); card.className = 'card';
+  const version = document.createElement('div'); version.className = 'version'; version.textContent = release.game;
+  const title = document.createElement('h3'); title.textContent = 'Mos Client Utility';
+  const info = document.createElement('p'); info.textContent = 'إصدار المود ' + release.mod + ' · Java ' + release.java + ' · Fabric';
+  const count = document.createElement('div'); count.className = 'count'; count.id = 'count-' + release.game; count.textContent = 'التحميلات: —';
+  const actions = document.createElement('div'); actions.className = 'actions';
+  const link = document.createElement('a'); link.className = 'btn primary'; link.textContent = 'تحميل ' + release.game;
+  link.href = local ? './downloads/' + release.file : '/api/download?version=' + encodeURIComponent(release.game);
+  if(local) link.download = release.file;
+  actions.append(link); card.append(version,title,info,count,actions); catalog.append(card);
+}
+async function refreshStats() {
+  const status = document.getElementById('status');
+  try {
+    if(local) throw new Error('local');
+    const response = await fetch('/api/stats', {cache:'no-store'});
+    if(!response.ok) throw new Error('unavailable');
+    const data = await response.json();
+    if(!data.available) throw new Error('unavailable');
+    document.getElementById('users').textContent = fmt(data.users);
+    document.getElementById('total').textContent = fmt(data.total);
+    document.getElementById('popular').textContent = data.popular || '—';
+    for(const release of releases) document.getElementById('count-' + release.game).textContent = 'التحميلات: ' + fmt(data.counts[release.game] || 0);
+    status.textContent = 'عدد المتصفحات تقديري باستخدام ملف تعريف ارتباط. طلبات التحميل لا تؤكد اكتمال تنزيل الملف.';
+  } catch {
+    status.textContent = 'الإحصائيات غير متاحة حاليًا. التحميل شغال بشكل عادي.';
+  }
+}
+refreshStats();
+catalog.addEventListener('click', event => {if(event.target.closest('a')) setTimeout(refreshStats, 2200)});
+</script>
+</body></html>
